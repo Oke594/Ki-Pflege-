@@ -32,8 +32,8 @@ h1{font-size:clamp(26px,3.6vw,42px)}
 .hs:hover .obj,.hs:focus-visible .obj{filter:brightness(1.05) drop-shadow(0 0 12px #1d6b7066)}
 .pin circle{fill:#1d6b70;stroke:#fff;stroke-width:3}
 .pin text{fill:#fff;font:600 17px "IBM Plex Sans",sans-serif;text-anchor:middle;dominant-baseline:central}
-.pin .pl rect{fill:#fff;stroke:#dde3e3}
-.pin .pl text{fill:#1b2629;font:500 15px "IBM Plex Sans",sans-serif;text-anchor:start}
+
+
 .hs.done .pin circle{fill:#fff;stroke:#1d6b70}.hs.done .pin>text{fill:#1d6b70}
 .hs:focus-visible .pin circle{stroke:#e8a33d;stroke-width:5}
 .halo{fill:#1d6b70;opacity:.3;transform-box:fill-box;transform-origin:center;animation:p 2.4s infinite}
@@ -50,12 +50,7 @@ h1{font-size:clamp(26px,3.6vw,42px)}
 .panel{position:fixed;top:16px;right:16px;bottom:96px;width:min(500px,calc(100% - 32px));background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 60px -24px #0008;overflow-y:auto;transform:translateX(calc(100% + 40px));transition:transform .35s ease;z-index:6}
 .open .panel{transform:none}.open .scrim{opacity:1;pointer-events:auto}
 .grab{display:none}
-.cards{display:none;gap:8px;padding:14px 12px 8px;margin:0;list-style:none}
-.cards button{width:100%;min-height:60px;display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 16px/1.3 "IBM Plex Sans",sans-serif;text-align:left;cursor:pointer}
-.cards .n{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--acc);color:var(--acc);font-size:14.5px;font-weight:600}
-.cards .done .n{background:var(--acc);color:#fff}
-.cards button::after{content:"›";margin-left:auto;color:var(--soft);font-size:24px;line-height:1}
-.cards button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+
 .ph{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);padding:20px 22px 16px;display:flex;gap:14px;justify-content:space-between;align-items:start}
 .ph small{display:block;color:var(--acc);font-weight:500;font-size:13.5px;margin-bottom:4px}
 .ph h2{font-size:clamp(22px,2.6vw,28px)}
@@ -73,9 +68,9 @@ h1{font-size:clamp(26px,3.6vw,42px)}
 @media(max-width:700px){
  body{padding-bottom:110px}
  header{padding:16px 16px 12px;gap:10px}h1{font-size:25px}.fq{font-size:14.5px;line-height:1.45;margin-top:6px}.prog{min-width:0;width:100%}
- .stage{padding:0 12px}.stage svg{border-radius:14px}
- .pin .pl{display:none}.pin{transform:scale(2.3);transform-box:fill-box;transform-origin:center}.halo{animation:none;opacity:0}
- .cards{display:grid}
+ body{display:flex;flex-direction:column;min-height:100svh}
+ .stage{padding:0 12px;flex:1;display:flex;align-items:center;width:100%}.stage svg{border-radius:14px}
+ .pin{transform:scale(2.3);transform-box:fill-box;transform-origin:center}.halo{animation:none;opacity:0}
  .dock{gap:2px;padding:5px;grid-template-columns:repeat(5,minmax(0,1fr))}
  .chip{flex-direction:column;justify-content:center;gap:4px;padding:6px 2px;min-height:64px;font-size:12.5px;text-align:center;hyphens:auto;overflow-wrap:anywhere}
  .panel{top:auto;left:0;right:0;bottom:0;width:100%;height:80%;border-radius:20px 20px 0 0;border-bottom:0;transform:translateY(105%);padding-bottom:calc(92px + env(safe-area-inset-bottom))}
@@ -122,15 +117,13 @@ h1{font-size:clamp(26px,3.6vw,42px)}
    <g fill="#1d6b70"><rect x="230" y="200" width="22" height="50"/><rect x="262" y="214" width="22" height="36" opacity=".7"/><rect x="294" y="226" width="22" height="24" opacity=".4"/></g>
    <rect x="86" y="214" width="110" height="6" rx="3" fill="#c9d2d3"/><rect x="86" y="230" width="90" height="6" rx="3" fill="#c9d2d3"/><rect x="86" y="246" width="120" height="6" rx="3" fill="#c9d2d3"/>
    <rect x="120" y="270" width="180" height="8" rx="3" fill="#9aa5a8"/></g>
-  <g class="pin"><circle class="halo" cx="352" cy="96" r="18"/><circle cx="352" cy="96" r="18"/><text x="352" y="96">1</text>
-   <g class="pl"><rect x="376" y="80" width="128" height="32" rx="16"/><text x="392" y="97">Ausgangslage</text></g></g></g>
+  <g class="pin"><circle class="halo" cx="352" cy="96" r="18"/><circle cx="352" cy="96" r="18"/><text x="352" y="96">1</text></g></g>
 
  <!-- 5 Philosophisch: Bild -->
  <g class="hs" data-i="4" tabindex="0" role="button" aria-label="Thema 5: Philosophisch gesehen">
   <g class="obj" filter="url(#sh)"><rect x="830" y="100" width="170" height="124" rx="4" fill="#2f3a3e"/><rect x="840" y="110" width="150" height="104" fill="#f7f4ee"/>
    <circle cx="948" cy="140" r="12" fill="#e8c98f"/><path d="M840 214v-40q30-26 58-6t52-16q22-12 40 2v60Z" fill="#9fb8b0"/><path d="M840 214v-22q34-18 66-2t84-8v32Z" fill="#6f8f92"/></g>
-  <g class="pin"><circle class="halo" cx="1000" cy="104" r="18"/><circle cx="1000" cy="104" r="18"/><text x="1000" y="104">5</text>
-   <g class="pl"><rect x="1024" y="88" width="160" height="32" rx="16"/><text x="1040" y="105">Philosophisch</text></g></g></g>
+  <g class="pin"><circle class="halo" cx="1000" cy="104" r="18"/><circle cx="1000" cy="104" r="18"/><text x="1000" y="104">5</text></g></g>
 
  <!-- 4 Recht: Bücherregal -->
  <g class="hs" data-i="3" tabindex="0" role="button" aria-label="Thema 4: Rechtliche Rahmenbedingungen">
@@ -139,8 +132,7 @@ h1{font-size:clamp(26px,3.6vw,42px)}
    <g id="books"><rect x="978" y="314" width="12" height="44" fill="#4f6a6e"/><rect x="992" y="318" width="10" height="40" fill="#c9b48f"/><rect x="1004" y="312" width="14" height="46" fill="#7d8f93"/><rect x="1020" y="320" width="9" height="38" fill="#9c5f4a"/><rect x="1031" y="314" width="13" height="44" fill="#d8d2c4"/><rect x="1046" y="318" width="11" height="40" fill="#2f4447"/><rect x="1059" y="312" width="14" height="46" fill="#6f8f92"/><rect x="1075" y="320" width="10" height="38" fill="#c9b48f"/><rect x="1087" y="314" width="12" height="44" fill="#4f6a6e"/><path d="M1104 358l10-42 11 2-10 42Z" fill="#d8d2c4"/></g>
    <use href="#books" y="62"/><use href="#books" y="124" x="6"/><rect x="980" y="496" width="70" height="36" fill="#f4f3ee"/><rect x="988" y="506" width="50" height="4" fill="#9aa5a8"/><rect x="988" y="516" width="36" height="4" fill="#9aa5a8"/>
    <path d="M1090 500h30v16q0 14-15 22q-15-8-15-22Z" fill="#c9b48f"/></g>
-  <g class="pin"><circle class="halo" cx="1060" cy="282" r="18"/><circle cx="1060" cy="282" r="18"/><text x="1060" y="282">4</text>
-   <g class="pl"><rect x="926" y="234" width="248" height="32" rx="16"/><text x="942" y="251">Rechtliche Rahmenbedingungen</text></g></g></g>
+  <g class="pin"><circle class="halo" cx="1060" cy="282" r="18"/><circle cx="1060" cy="282" r="18"/><text x="1060" y="282">4</text></g></g>
 
  <!-- 2 KI heute: Schreibtisch + Bett mit Sensor -->
  <g class="hs" data-i="1" tabindex="0" role="button" aria-label="Thema 2: Was KI schon übernehmen kann">
@@ -152,8 +144,7 @@ h1{font-size:clamp(26px,3.6vw,42px)}
     <path d="M286 372q-6-12 0-24M316 372q6-12 0-24" fill="none" stroke="#1d6b70" stroke-width="3" stroke-linecap="round"/>
     <path d="M360 470h70v14h-70zM392 484h6v80h-6zM366 570h60v6h-60z" fill="#3e4a4f"/><rect x="418" y="380" width="12" height="94" rx="4" fill="#3e4a4f"/></g>
   </g>
-  <g class="pin"><circle class="halo" cx="200" cy="314" r="18"/><circle cx="200" cy="314" r="18"/><text x="200" y="314">2</text>
-   <g class="pl"><rect x="224" y="298" width="240" height="32" rx="16"/><text x="240" y="315">Was KI schon übernehmen kann</text></g></g></g>
+  <g class="pin"><circle class="halo" cx="200" cy="314" r="18"/><circle cx="200" cy="314" r="18"/><text x="200" y="314">2</text></g></g>
 
  <!-- Bett mit Sensor (gehört zu 2) -->
  <g class="hs" data-i="1" tabindex="-1" aria-hidden="true">
@@ -171,14 +162,13 @@ h1{font-size:clamp(26px,3.6vw,42px)}
    <ellipse cx="760" cy="640" rx="54" ry="8" fill="#0002"/><rect x="718" y="540" width="84" height="96" rx="22" fill="#f2f4f4"/><rect x="718" y="618" width="84" height="20" rx="8" fill="#2e3a3f"/><rect x="718" y="612" width="84" height="5" fill="#2aa6a0"/>
    <rect x="730" y="556" width="60" height="16" rx="4" fill="#cfd6d7"/><rect x="754" y="504" width="12" height="36" fill="#9aa5a8"/>
    <rect x="722" y="468" width="76" height="44" rx="6" fill="#2e3a3f"/><rect x="727" y="473" width="66" height="34" rx="3" fill="#0e2326"/><rect x="733" y="481" width="40" height="5" rx="2" fill="#4fb3b5"/><rect x="733" y="492" width="28" height="5" rx="2" fill="#9fb0b2"/></g>
-  <g class="pin"><circle class="halo" cx="808" cy="460" r="18"/><circle cx="808" cy="460" r="18"/><text x="808" y="460">3</text>
-   <g class="pl"><rect x="560" y="444" width="224" height="32" rx="16"/><text x="576" y="461">KI in Zukunft – und was nicht</text></g></g></g>
+  <g class="pin"><circle class="halo" cx="808" cy="460" r="18"/><circle cx="808" cy="460" r="18"/><text x="808" y="460">3</text></g></g>
 
  <!-- Pflanze -->
  <g filter="url(#sh)"><path d="M440 640h44l-6 38h-32Z" fill="#e4ded4"/><g fill="#6f8f6a"><ellipse cx="450" cy="610" rx="16" ry="34" transform="rotate(-20 450 610)"/><ellipse cx="474" cy="606" rx="15" ry="36" transform="rotate(18 474 606)"/><ellipse cx="462" cy="598" rx="12" ry="40"/></g></g>
 </svg>
 </main>
-<ul class="cards" id="cards" aria-label="Themenübersicht"></ul>
+
 
 <nav class="dock" id="dock" aria-label="Themen"></nav>
 
@@ -214,8 +204,7 @@ const THEMEN=[
 /* ===================================================================== */
 
 const $=id=>document.getElementById(id);const seen=new Set();let cur=-1,last=null;const N=THEMEN.length;
-function cards(){$("cards").innerHTML=THEMEN.map((t,i)=>`<li><button class="${seen.has(i)?"done":""}" data-i="${i}"><span class="n">${i+1}</span><span>${t.titel}</span></button></li>`).join("");}
-function dock(){cards();$("dock").innerHTML=THEMEN.map((t,i)=>`<button class="chip${seen.has(i)?" done":""}${i===cur?" on":""}" data-i="${i}" aria-label="Thema ${i+1}: ${t.titel}"><span class="n">${i+1}</span><span>${t.kurz}</span></button>`).join("");}
+function dock(){$("dock").innerHTML=THEMEN.map((t,i)=>`<button class="chip${seen.has(i)?" done":""}${i===cur?" on":""}" data-i="${i}" aria-label="Thema ${i+1}: ${t.titel}"><span class="n">${i+1}</span><span>${t.kurz}</span></button>`).join("");}
 function prog(){$("pc").textContent=seen.size+" von "+N;$("pbar").style.width=seen.size/N*100+"%";
  document.querySelectorAll(".hs").forEach(h=>h.classList.toggle("done",seen.has(+h.dataset.i)));dock();}
 function show(i){if(!document.body.classList.contains("open"))last=document.activeElement;cur=i;seen.add(i);prog();const t=THEMEN[i];
@@ -225,7 +214,6 @@ function show(i){if(!document.body.classList.contains("open"))last=document.acti
  document.body.classList.add("open");$("panel").scrollTop=0;$("x").focus();}
 function hide(){document.body.classList.remove("open");cur=-1;dock();if(last&&last.focus)last.focus();}
 document.querySelectorAll(".hs").forEach(h=>{h.addEventListener("click",()=>show(+h.dataset.i));h.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();show(+h.dataset.i);}});});
-$("cards").addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(+b.dataset.i);});
 $("dock").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b)show(+b.dataset.i);});
 $("x").onclick=hide;$("scrim").onclick=hide;
 $("prev").onclick=()=>show(cur-1);$("next").onclick=()=>cur<N-1?show(cur+1):hide();
