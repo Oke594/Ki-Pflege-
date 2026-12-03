@@ -58,6 +58,8 @@ h1{font-size:clamp(26px,3.6vw,42px)}
 .pb{padding:20px 22px 26px}
 .pb p{margin:0 0 14px}.pb h3{font-size:17px;margin:20px 0 6px}.pb ul{margin:0 0 14px;padding-left:20px}.pb li{margin:4px 0}
 .pb a{color:var(--acc)}
+.law{margin:0 0 14px}.law dt{font-weight:600;color:var(--acc);font-size:15px;margin-top:10px}.law dd{margin:2px 0 0}
+.pb ul.q{font-size:14px;color:var(--soft)}
 .free{min-height:46vh;border:2px dashed var(--line);border-radius:14px;display:grid;place-items:center;text-align:center;padding:24px;color:var(--soft)}
 .free b{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
 .free small{font-size:13.5px}
@@ -191,15 +193,54 @@ h1{font-size:clamp(26px,3.6vw,42px)}
    ===================================================================== */
 const THEMEN=[
  {kurz:"Ausgangslage", titel:"Ausgangslage",
-  text:``},
+  text:`<h3>Fachkräftemangel</h3>
+<ul><li>Der Bedarf an Pflegekräften steigt bis zum Jahr 2049 um ein Drittel auf 2,15 Millionen.</li></ul>
+<h3>Hohe Belastung</h3>
+<ul><li>Viele Krankheitstage: Altenpflege und Krankenpflege weisen mit 33,2 bzw. 25,7 Fehltagen im Jahr deutlich höhere Fehlzeiten auf als andere Berufe mit 18,2.</li><li>Überstunden</li><li>Jede fünfte Pflegekraft denkt darüber nach, ihren Beruf aufzugeben.</li></ul>
+<h3>Dokumentationsaufwand</h3>
+<ul><li>Knapp 3 Stunden täglich gehen für bürokratische Aufgaben verloren (Stand 2024).</li><li>Ein Drittel beschäftigt sich bei der Arbeit mit Dokumentationsaufgaben, statt sich um Patienten zu kümmern.</li><li>Bei einer Stunde weniger Dokumentationsarbeit stünden rund 42.870 Pflegekräfte zusätzlich für patientennahe Tätigkeiten zur Verfügung.</li></ul>
+<h3>Schwache Digitalisierung</h3>
+<ul><li>494 Pflegeeinrichtungen wurden befragt.</li><li>57 % sind an die Telematikinfrastruktur angeschlossen oder planen es.</li><li>Probleme gibt es bei Technik, Kosten und Schulungen.</li><li>Digitalisierung soll die Arbeit erleichtern.</li><li>Es werden mehr Geld, Zeit und Unterstützung benötigt.</li></ul>
+<h3>Demografischer Wandel</h3>
+<ul><li>Immer mehr ältere Menschen mit Demenz.</li></ul>
+<h3>Quellen</h3>
+<ul class="q"><li><a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/01/PD24_033_23_12.html" target="_blank" rel="noopener">Statistisches Bundesamt: Pflegekräftevorausberechnung</a></li><li><a href="https://www.evangelisch.de/inhalte/209182/07-12-2022/studie-pflegekraefte-sind-zu-sehr-belastet" target="_blank" rel="noopener">evangelisch.de: Studie – Pflegekräfte sind zu sehr belastet</a></li><li><a href="https://aerztestellen.aerzteblatt.de/de/redaktion/aktuelle-umfrage-so-gross-ist-die-buerokratiebelastung-kliniken" target="_blank" rel="noopener">Ärzteblatt: So groß ist die Bürokratiebelastung</a></li><li><a href="https://www.diakonie.de/diakonie_de/user_upload/diakonie.de/PDFs/Publikationen/Ergebnisse_Umfrage_zu_Digitalisierung_und_Telematikinfrastruktur_in_der_Diakonie.pdf" target="_blank" rel="noopener">Diakonie: Umfrage zu Digitalisierung und Telematikinfrastruktur</a></li><li><a href="https://www.pharmazeutische-zeitung.de/die-zahlen-steigen-auch-bei-den-juengeren-135029/" target="_blank" rel="noopener">Pharmazeutische Zeitung: Die Zahlen steigen auch bei den Jüngeren</a></li></ul>`},
  {kurz:"KI heute", titel:"Was KI schon übernehmen kann",
-  text:``},
+  text:`<h3>Dokumentation mit KI (weniger Verwaltungsaufwand)</h3>
+<ul><li>Spracheingabe statt Tippen</li><li>Berichte automatisch strukturieren</li><li>Entwürfe für die Pflegeplanung, Freigabe durch die Pflegefachkraft</li></ul>
+<h3>KI-Sturzerkennung</h3>
+<ul><li>Sensoren erkennen Stürze und alarmieren.</li><li>Risikomuster früh erkennen (Sturzprognose)</li><li>Grenzen: Fehlalarme, Datenschutz</li></ul>
+<h3>Interaktion mit Robotern</h3>
+<ul><li>Serviceroboter bringen Gegenstände.</li><li>Gespräche und Übungen</li></ul>
+<h3>Quellen</h3>
+<ul class="q"><li><a href="https://noa-notes.org/non-brand" target="_blank" rel="noopener">noa notes</a></li><li><a href="https://www.mobotix.com/de/sturzerkennungstechnologie-wie-ki-verletzungen-reduziert-und-leben-rettet" target="_blank" rel="noopener">MOBOTIX: KI-Sturzerkennung – mehr Patientensicherheit</a></li><li><a href="https://www.tagesschau.de/wissen/technologie/robotereinsatz-in-der-pflege-100.html" target="_blank" rel="noopener">tagesschau.de: Robotereinsatz in der Pflege</a></li></ul>`},
  {kurz:"Zukunft", titel:"Was KI in Zukunft übernehmen kann – und was nicht",
-  text:``},
+  text:`<h3>In Zukunft</h3>
+<ul><li>Schieben von Rollstühlen</li><li>Medikationsplanung und -dokumentation</li><li>Proaktive Überwachung von Vitaldaten: Die KI gibt Warnsignale aus und ermöglicht den Pflegekräften so schnelle Reaktionen.</li></ul>
+<h3>Was KI nicht übernehmen kann</h3>
+<ul><li>Menschliche Zuwendung und Empathie</li><li>Persönliche Beziehung und Vertrauen</li><li>Ethisches Urteilsvermögen: Entscheidungen treffen, die nicht nach Fakten, sondern nach Werten, Mitgefühl und moralischem Feingefühl gehen</li><li>Verantwortung, also Konsequenzen übernehmen</li><li>Flexibilität im Umgang mit komplexeren Situationen</li></ul>
+<h3>Quelle</h3>
+<ul class="q"><li><a href="https://www.careflex.de/ki-in-der-pflege-chancen-herausforderungen-und-zukunftsperspektiven/" target="_blank" rel="noopener">careflex: KI in der Pflege – Chancen, Herausforderungen und Zukunftsperspektiven</a></li></ul>`},
  {kurz:"Recht", titel:"Rechtliche Rahmenbedingungen",
-  text:``},
+  text:`<dl class="law"><dt>KI-Verordnung</dt><dd>Hochrisiko prüfen, menschliche Aufsicht dokumentieren, Mitarbeitende schulen.</dd>
+<dt>MDR</dt><dd>Dient die KI der Diagnose oder Therapie, braucht sie eine CE-Kennzeichnung.</dd>
+<dt>DSGVO</dt><dd>Gesundheitsdaten brauchen eine Rechtsgrundlage, eine Datenschutz-Folgenabschätzung und einen Auftragsverarbeitungsvertrag.</dd>
+<dt>PflBG § 4</dt><dd>Vorbehaltsaufgaben (Aufgaben, die nur von Pflegefachkräften gemacht werden dürfen) bleiben bei Pflegefachpersonen, KI unterstützt nur.</dd>
+<dt>SGB XI §§ 113, 114</dt><dd>KI-Pflegepläne müssen von einer Pflegefachkraft geprüft und freigegeben werden.</dd>
+<dt>Haftung</dt><dd>Die Verantwortung bleibt bei Pflegekraft und Träger, die Prüfung wird dokumentiert.</dd></dl>
+<h3>Quellen</h3>
+<ul class="q"><li><a href="https://www.grantthornton.de/themen/2025/ki-verordnung-der-eu-hochrisiko-ki-systeme-im-gesundheitswesen/" target="_blank" rel="noopener">Grant Thornton: KI-Verordnung der EU – Hochrisiko-KI-Systeme im Gesundheitswesen</a></li><li><a href="https://www.dr-datenschutz.de/datenschutz-in-der-pflege-teil-1/" target="_blank" rel="noopener">Dr. Datenschutz: Datenschutz in der Pflege</a></li><li><a href="https://www.ki-syndikat.de/usecases/pflege/08-pflegeplanung/" target="_blank" rel="noopener">KI-Syndikat: Use Case Pflegeplanung</a></li></ul>`},
  {kurz:"Philosophie", titel:"Philosophisch gesehen",
-  text:``}
+  text:`<h3>Immanuel Kant: die Selbstzweckformel</h3>
+<p>Die Selbstzweckformel verlangt, die Menschheit in jeder Person immer „zugleich als Zweck, niemals bloß als Mittel“ zu behandeln.</p>
+<p>Das heißt: Menschen dürfen niemals bloß als Mittel zum Erreichen eines Ziels benutzt werden, sondern müssen immer auch als Selbstzweck respektiert werden.</p>
+<h3>Beispiel Sturzerkennungssoftware</h3>
+<dl class="law"><dt>Bloß als Mittel</dt><dd>Die Software überwacht Menschen heimlich und sammelt ihre Daten für fremde Zwecke, ohne ihre Selbstbestimmung zu respektieren.</dd>
+<dt>Als Zweck</dt><dd>Die Software erkennt Stürze, um Menschen zu helfen und ihre Sicherheit zu gewährleisten. Dabei werden ihre Privatsphäre und Selbstbestimmung respektiert.</dd></dl>
+<h3>KI und Menschenwürde</h3>
+<ul><li>Menschliche Erfahrung, Beziehungen, Verantwortung und Verletzlichkeit können nicht auf Datenverarbeitung reduziert werden.</li><li>Mit der wachsenden Verbreitung von KI stellen sich nicht nur Fragen nach Effizienz und Innovation, sondern auch nach Verantwortung, Freiheit, Teilhabe und gesellschaftlichem Zusammenhalt.</li></ul>
+<h3>Quelle</h3>
+<ul class="q"><li><a href="https://www.kas.de/de/veranstaltungsberichte/detail/-/content/ki-und-menschenwuerde" target="_blank" rel="noopener">Vgl. Konrad-Adenauer-Stiftung: KI und Menschenwürde</a></li></ul>`}
 ];
 /* ===================================================================== */
 
