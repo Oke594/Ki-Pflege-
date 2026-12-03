@@ -61,6 +61,7 @@ h1{font-size:clamp(26px,3.6vw,42px)}
 .law{margin:0 0 14px}.law dt{font-weight:600;color:var(--acc);font-size:15px;margin-top:10px}.law dd{margin:2px 0 0}
 .pb ul.q{font-size:14px;color:var(--soft)}
 .two{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:6px 0 10px}.two>div{border:1px solid var(--line);border-radius:12px;padding:4px 14px 4px}.two h3{margin-top:10px}
+.pb small{font-size:13.5px;color:var(--soft)}
 .free{min-height:46vh;border:2px dashed var(--line);border-radius:14px;display:grid;place-items:center;text-align:center;padding:24px;color:var(--soft)}
 .free b{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
 .free small{font-size:13.5px}
@@ -235,22 +236,35 @@ const THEMEN=[
 <h3>Quellen</h3>
 <ul class="q"><li><a href="https://www.grantthornton.de/themen/2025/ki-verordnung-der-eu-hochrisiko-ki-systeme-im-gesundheitswesen/" target="_blank" rel="noopener">Grant Thornton: KI-Verordnung der EU – Hochrisiko-KI-Systeme im Gesundheitswesen</a></li><li><a href="https://www.dr-datenschutz.de/datenschutz-in-der-pflege-teil-1/" target="_blank" rel="noopener">Dr. Datenschutz: Datenschutz in der Pflege</a></li><li><a href="https://www.ki-syndikat.de/usecases/pflege/08-pflegeplanung/" target="_blank" rel="noopener">KI-Syndikat: Use Case Pflegeplanung</a></li></ul>`},
  {kurz:"Philosophie", titel:"Philosophisch gesehen",
-  text:`<h3>Immanuel Kant: die Selbstzweckformel</h3>
-<p>Die Selbstzweckformel verlangt, die Menschheit in jeder Person immer „zugleich als Zweck, niemals bloß als Mittel“ zu behandeln.</p>
+  text:`<h3>Begriffe aus der Forschungsfrage</h3>
+<dl class="law"><dt>Würde</dt><dd>Nach Kant hat alles entweder einen Preis oder eine Würde. Was einen Preis hat, kann ersetzt werden. Der Mensch hat Würde, er ist unersetzbar und darf nicht verrechnet werden.</dd>
+<dt>Autonomie</dt><dd>Bei Kant die Fähigkeit des Menschen, sich selbst durch Vernunft Gesetze zu geben. In der Pflege bedeutet das Selbstbestimmung: Der Mensch entscheidet mit, was mit ihm und seinen Daten geschieht.</dd>
+<dt>Zuwendung</dt><dd>Echte Aufmerksamkeit für einen anderen Menschen, mit Mitgefühl und Beziehung. Eine Maschine kann Abläufe erledigen, aber nicht wirklich für jemanden da sein.</dd></dl>
+<h3>Immanuel Kant: die Selbstzweckformel</h3>
+<p>Die Selbstzweckformel verlangt, die Menschheit in jeder Person immer „zugleich als Zweck, niemals bloß als Mittel“ zu behandeln.<br><small>(Kant: Grundlegung zur Metaphysik der Sitten, 1785, AA IV 429)</small></p>
 <p>Das heißt: Menschen dürfen niemals bloß als Mittel zum Erreichen eines Ziels benutzt werden, sondern müssen immer auch als Selbstzweck respektiert werden.</p>
 <h3>Beispiel Sturzerkennungssoftware</h3>
 <dl class="law"><dt>Bloß als Mittel</dt><dd>Die Software überwacht Menschen heimlich und sammelt ihre Daten für fremde Zwecke, ohne ihre Selbstbestimmung zu respektieren.</dd>
 <dt>Als Zweck</dt><dd>Die Software erkennt Stürze, um Menschen zu helfen und ihre Sicherheit zu gewährleisten. Dabei werden ihre Privatsphäre und Selbstbestimmung respektiert.</dd></dl>
+<h3>Gegenposition: Utilitarismus</h3>
+<p>Der Utilitarismus (Jeremy Bentham, John Stuart Mill) bewertet Handlungen nach ihren Folgen: Richtig ist, was das größte Glück für die größte Zahl von Menschen bringt.</p>
+<ul><li>Aus dieser Sicht wäre viel KI in der Pflege gut, wenn dadurch mehr Menschen versorgt werden und Pflegekräfte weniger belastet sind.</li><li>Problem: Der Einzelne kann dabei übergangen werden, etwa wenn Menschen ohne ihr Wissen überwacht werden, weil es insgesamt nützlich ist.</li><li>Genau hier widerspricht Kant: Die Würde des Einzelnen darf nicht gegen den Nutzen für viele verrechnet werden.</li></ul>
 <h3>KI und Menschenwürde</h3>
-<ul><li>Menschliche Erfahrung, Beziehungen, Verantwortung und Verletzlichkeit können nicht auf Datenverarbeitung reduziert werden.</li><li>Mit der wachsenden Verbreitung von KI stellen sich nicht nur Fragen nach Effizienz und Innovation, sondern auch nach Verantwortung, Freiheit, Teilhabe und gesellschaftlichem Zusammenhalt.</li></ul>
-<h3>Quelle</h3>
-<ul class="q"><li><a href="https://www.kas.de/de/veranstaltungsberichte/detail/-/content/ki-und-menschenwuerde" target="_blank" rel="noopener">Vgl. Konrad-Adenauer-Stiftung: KI und Menschenwürde</a></li></ul>`},
+<ul><li>Menschliche Erfahrung, Beziehungen, Verantwortung und Verletzlichkeit lassen sich nicht auf Datenverarbeitung reduzieren (sinngemäß nach KAS).</li><li>Mit der Verbreitung von KI geht es nicht nur um Effizienz und Innovation, sondern auch um Verantwortung, Freiheit, Teilhabe und gesellschaftlichen Zusammenhalt (sinngemäß nach KAS).</li></ul>
+<h3>Quellen</h3>
+<ul class="q"><li>Immanuel Kant: Grundlegung zur Metaphysik der Sitten (1785)</li><li><a href="https://www.kas.de/de/veranstaltungsberichte/detail/-/content/ki-und-menschenwuerde" target="_blank" rel="noopener">Konrad-Adenauer-Stiftung: KI und Menschenwürde</a></li></ul>`},
  {kurz:"Fazit", titel:"Antwort auf die Forschungsfrage",
   text:`<p><b>Wie weit darf die KI in der Pflege menschliche Aufgaben ersetzen, um den Fachkräftemangel auszugleichen, ohne Würde, Autonomie und menschliche Zuwendung zu gefährden?</b></p>
-
-<p>KI darf in der Pflege so weit Aufgaben übernehmen, wie sie Pflegekräfte von Tätigkeiten entlastet, die nicht direkt am Menschen stattfinden: Dokumentation, Überwachung, Medikationsdokumentation und Transporte. Die gewonnene Zeit muss dann wieder in die Zuwendung zum Menschen fließen.</p>
-<p>Nicht ersetzen darf KI das, was Pflege menschlich macht: Zuwendung, Empathie, Vertrauen, ethische Entscheidungen und Verantwortung. Auch rechtlich bleiben Vorbehaltsaufgaben und die Freigabe von Pflegeplänen bei Pflegefachkräften.</p>
-<p>Nach Kant darf KI den Menschen nie bloß als Mittel behandeln, sondern muss ihm als Zweck dienen. KI kann den Fachkräftemangel deshalb nicht allein ausgleichen, aber spürbar abmildern. Sie ersetzt einzelne Aufgaben, nicht die Pflegekraft.</p>`}
+<h3>These</h3>
+<p>KI darf in der Pflege Aufgaben übernehmen, die nicht direkt am Menschen stattfinden, aber nicht die menschliche Zuwendung selbst ersetzen.</p>
+<h3>Argument mit Kant</h3>
+<p>Nach Kant hat jeder Mensch Würde und muss immer auch als Zweck behandelt werden. KI ist deshalb erlaubt, wenn sie dem Menschen dient, etwa durch weniger Dokumentation, Sturzerkennung oder Warnungen bei Vitaldaten. Sie darf ihn aber nicht zum bloßen Datenpunkt machen und muss seine Autonomie, also seine Selbstbestimmung, achten.</p>
+<h3>Gegenargument: Utilitarismus</h3>
+<p>Ein Utilitarist würde sagen: Wenn KI mehr Menschen versorgt und den Fachkräftemangel ausgleicht, ist möglichst viel KI richtig, weil der Nutzen für alle steigt.</p>
+<h3>Abwägung</h3>
+<p>Der Utilitarismus hat recht, dass der Fachkräftemangel ein echtes Problem ist und KI vielen helfen kann. Aber er übersieht den Einzelnen. Zuwendung, Empathie, Vertrauen und ethische Entscheidungen kann KI nicht leisten. Wer sie ersetzt, behandelt Pflegebedürftige bloß als Mittel. Auch das Recht verlangt, dass Vorbehaltsaufgaben und die Freigabe von Pflegeplänen bei Pflegefachkräften bleiben.</p>
+<h3>Fazit</h3>
+<p>KI darf so weit gehen, wie sie Pflegekräfte entlastet und die gewonnene Zeit in Zuwendung fließt. Sie kann den Fachkräftemangel abmildern, aber nicht allein ausgleichen. Sie ersetzt einzelne Aufgaben, nicht die Pflegekraft.</p>`}
 ];
 /* ===================================================================== */
 
