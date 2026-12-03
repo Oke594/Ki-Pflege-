@@ -39,7 +39,7 @@ h1{font-size:clamp(26px,3.6vw,42px)}
 .halo{fill:#1d6b70;opacity:.3;transform-box:fill-box;transform-origin:center;animation:p 2.4s infinite}
 .hs.done .halo{display:none}
 @keyframes p{0%{transform:scale(1);opacity:.35}100%{transform:scale(2);opacity:0}}
-.dock{position:fixed;left:50%;bottom:max(12px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(1000px,calc(100% - 24px));display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 40px -20px #0007;z-index:7}
+.dock{position:fixed;left:50%;bottom:max(12px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(1000px,calc(100% - 24px));display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 40px -20px #0007;z-index:7}
 .chip{min-height:52px;display:flex;align-items:center;gap:10px;padding:6px 10px;border-radius:11px;border:1px solid transparent;background:transparent;color:var(--ink);font:500 14.5px/1.2 "IBM Plex Sans",sans-serif;text-align:left;cursor:pointer}
 .chip:hover{background:var(--acc-bg)}
 .chip .n{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--acc);color:var(--acc);font-size:13.5px;font-weight:600}
@@ -60,6 +60,7 @@ h1{font-size:clamp(26px,3.6vw,42px)}
 .pb a{color:var(--acc)}
 .law{margin:0 0 14px}.law dt{font-weight:600;color:var(--acc);font-size:15px;margin-top:10px}.law dd{margin:2px 0 0}
 .pb ul.q{font-size:14px;color:var(--soft)}
+.two{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:6px 0 10px}.two>div{border:1px solid var(--line);border-radius:12px;padding:4px 14px 4px}.two h3{margin-top:10px}
 .free{min-height:46vh;border:2px dashed var(--line);border-radius:14px;display:grid;place-items:center;text-align:center;padding:24px;color:var(--soft)}
 .free b{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
 .free small{font-size:13.5px}
@@ -73,10 +74,11 @@ h1{font-size:clamp(26px,3.6vw,42px)}
  body{display:flex;flex-direction:column;min-height:100svh}
  .stage{padding:0 12px;flex:1;display:flex;align-items:center;width:100%}.stage svg{border-radius:14px}
  .pin{transform:scale(2.3);transform-box:fill-box;transform-origin:center}.halo{animation:none;opacity:0}
- .dock{gap:2px;padding:5px;grid-template-columns:repeat(5,minmax(0,1fr))}
- .chip{flex-direction:column;justify-content:center;gap:4px;padding:6px 2px;min-height:64px;font-size:12.5px;text-align:center;hyphens:auto;overflow-wrap:anywhere}
+ .dock{gap:1px;padding:4px;grid-template-columns:repeat(6,minmax(0,1fr))}
+ .chip{flex-direction:column;justify-content:center;gap:4px;padding:6px 2px;min-height:64px;font-size:11.5px;text-align:center;hyphens:auto;overflow-wrap:anywhere}
  .panel{top:auto;left:0;right:0;bottom:0;width:100%;height:80%;border-radius:20px 20px 0 0;border-bottom:0;transform:translateY(105%);padding-bottom:calc(92px + env(safe-area-inset-bottom))}
  .grab{display:block;width:40px;height:5px;border-radius:5px;background:var(--line);margin:8px auto 0}
+ .two{grid-template-columns:minmax(0,1fr)}
  .ph{padding:10px 16px 12px}.ph h2{font-size:21px}.pb{padding:16px 16px 26px}.free{min-height:34vh}}
 @media(prefers-reduced-motion:reduce){.halo{animation:none}.panel,.scrim,.bar i{transition:none}}
 </style>
@@ -87,11 +89,11 @@ h1{font-size:clamp(26px,3.6vw,42px)}
   <h1>KI in der Pflege</h1>
   <p class="fq"><b>Forschungsfrage:</b> Wie weit darf die KI in der Pflege menschliche Aufgaben ersetzen, um den Fachkräftemangel auszugleichen, ohne Würde, Autonomie und menschliche Zuwendung zu gefährden?</p>
  </div>
- <div class="prog" aria-live="polite"><span id="pc">0 von 5</span><span class="bar"><i id="pbar"></i></span></div>
+ <div class="prog" aria-live="polite"><span id="pc">0 von 6</span><span class="bar"><i id="pbar"></i></span></div>
 </header>
 
 <main class="stage">
-<svg viewBox="0 0 1200 680" role="img" aria-label="Gezeichnetes Pflegezimmer mit fünf anklickbaren Themen">
+<svg viewBox="0 0 1200 680" role="img" aria-label="Gezeichnetes Pflegezimmer mit sechs anklickbaren Themen">
  <defs>
   <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f3ee"/><stop offset="1" stop-color="#e9e7e0"/></linearGradient>
   <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9c4a3"/><stop offset="1" stop-color="#c8ab83"/></linearGradient>
@@ -105,10 +107,12 @@ h1{font-size:clamp(26px,3.6vw,42px)}
  <g stroke="#00000014" stroke-width="2"><path d="M0 530H1200M0 580H1200M0 635H1200"/><path d="M150 490 110 680M360 490 340 680M600 490V680M840 490 860 680M1050 490 1090 680"/></g>
  <rect y="484" width="1200" height="10" fill="#bcc5c4"/>
 
- <!-- Fenster -->
- <g><rect x="520" y="70" width="250" height="190" rx="6" fill="#fff" filter="url(#sh)"/><rect x="532" y="82" width="226" height="166" rx="3" fill="url(#sky)"/>
+ <!-- 6 Fazit: Fenster -->
+ <g class="hs" data-i="5" tabindex="0" role="button" aria-label="Thema 6: Antwort auf die Forschungsfrage">
+  <g class="obj"><rect x="520" y="70" width="250" height="190" rx="6" fill="#fff" filter="url(#sh)"/><rect x="532" y="82" width="226" height="166" rx="3" fill="url(#sky)"/>
   <g fill="#9fb2b8"><rect x="560" y="150" width="34" height="56"/><rect x="606" y="140" width="28" height="66"/><rect x="690" y="156" width="40" height="50"/></g>
   <path d="M645 82v166M532 165h226" stroke="#fff" stroke-width="7"/><rect x="510" y="258" width="270" height="12" rx="3" fill="#fff"/></g>
+  <g class="pin"><circle class="halo" cx="770" cy="76" r="18"/><circle cx="770" cy="76" r="18"/><text x="770" y="76">6</text></g></g>
 
  <!-- 1 Ausgangslage: Whiteboard -->
  <g class="hs" data-i="0" tabindex="0" role="button" aria-label="Thema 1: Ausgangslage">
@@ -240,7 +244,15 @@ const THEMEN=[
 <h3>KI und Menschenwürde</h3>
 <ul><li>Menschliche Erfahrung, Beziehungen, Verantwortung und Verletzlichkeit können nicht auf Datenverarbeitung reduziert werden.</li><li>Mit der wachsenden Verbreitung von KI stellen sich nicht nur Fragen nach Effizienz und Innovation, sondern auch nach Verantwortung, Freiheit, Teilhabe und gesellschaftlichem Zusammenhalt.</li></ul>
 <h3>Quelle</h3>
-<ul class="q"><li><a href="https://www.kas.de/de/veranstaltungsberichte/detail/-/content/ki-und-menschenwuerde" target="_blank" rel="noopener">Vgl. Konrad-Adenauer-Stiftung: KI und Menschenwürde</a></li></ul>`}
+<ul class="q"><li><a href="https://www.kas.de/de/veranstaltungsberichte/detail/-/content/ki-und-menschenwuerde" target="_blank" rel="noopener">Vgl. Konrad-Adenauer-Stiftung: KI und Menschenwürde</a></li></ul>`},
+ {kurz:"Fazit", titel:"Antwort auf die Forschungsfrage",
+  text:`<p><b>Wie weit darf die KI in der Pflege menschliche Aufgaben ersetzen, um den Fachkräftemangel auszugleichen, ohne Würde, Autonomie und menschliche Zuwendung zu gefährden?</b></p>
+<div class="two"><div><h3>Pro</h3><ul><li>Weniger Dokumentationsaufwand: Spracheingabe und automatische Berichte sparen Zeit.</li><li>Mehr Zeit für Patienten: Eine Stunde weniger Dokumentation entspräche rund 42.870 zusätzlichen Pflegekräften.</li><li>Mehr Sicherheit: Sturzerkennung und Überwachung von Vitaldaten warnen früh.</li><li>Körperliche Entlastung durch Serviceroboter, zum Beispiel beim Bringen von Gegenständen.</li><li>Hilfe gegen Fachkräftemangel und hohe Belastung.</li></ul></div>
+<div><h3>Contra</h3><ul><li>Fehlalarme und Fehler der KI</li><li>Datenschutz bei sensiblen Gesundheitsdaten</li><li>Gefahr der Überwachung ohne Selbstbestimmung</li><li>KI kann keine Zuwendung, Empathie, Beziehung und kein ethisches Urteil leisten.</li><li>Schwache Digitalisierung, hohe Kosten und fehlende Schulungen</li><li>Verantwortung und Haftung bleiben beim Menschen.</li></ul></div></div>
+<h3>Antwort</h3>
+<p>KI darf in der Pflege so weit Aufgaben übernehmen, wie sie Pflegekräfte von Tätigkeiten entlastet, die nicht direkt am Menschen stattfinden: Dokumentation, Überwachung, Medikationsdokumentation und Transporte. Die gewonnene Zeit muss dann wieder in die Zuwendung zum Menschen fließen.</p>
+<p>Nicht ersetzen darf KI das, was Pflege menschlich macht: Zuwendung, Empathie, Vertrauen, ethische Entscheidungen und Verantwortung. Auch rechtlich bleiben Vorbehaltsaufgaben und die Freigabe von Pflegeplänen bei Pflegefachkräften.</p>
+<p>Nach Kant darf KI den Menschen nie bloß als Mittel behandeln, sondern muss ihm als Zweck dienen. KI kann den Fachkräftemangel deshalb nicht allein ausgleichen, aber spürbar abmildern. Sie ersetzt einzelne Aufgaben, nicht die Pflegekraft.</p>`}
 ];
 /* ===================================================================== */
 
