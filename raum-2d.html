@@ -21,8 +21,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex San
 h1,h2,h3{font-weight:600;line-height:1.12;margin:0;text-wrap:balance}
 header{max-width:1240px;margin:0 auto;padding:clamp(18px,3vw,36px) max(4vw,16px) 16px;display:flex;flex-wrap:wrap;gap:14px 32px;justify-content:space-between;align-items:end}
 h1{font-size:clamp(26px,3.6vw,42px)}
-.fq{margin:10px 0 0;max-width:68ch;color:var(--soft)}
-.fq b{color:var(--ink);font-weight:500}
+.fq{margin:22px 0 0;max-width:68ch;color:var(--soft)}
+.fq b{display:block;color:var(--acc);font-weight:600;font-size:14px;margin-bottom:6px}
 .prog{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--soft);min-width:200px}
 .bar{flex:1;height:6px;border-radius:6px;background:var(--line);overflow:hidden}
 .bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .5s}
@@ -70,7 +70,7 @@ h1{font-size:clamp(26px,3.6vw,42px)}
 .btn[hidden]{display:none}
 @media(max-width:700px){
  body{padding-bottom:110px}
- header{padding:16px 16px 12px;gap:10px}h1{font-size:25px}.fq{font-size:14.5px;line-height:1.45;margin-top:6px}.prog{min-width:0;width:100%}
+ header{padding:22px 18px 18px;gap:22px}h1{font-size:27px}.fq{font-size:15px;line-height:1.55;margin-top:18px}.prog{min-width:0;width:100%}
  body{display:flex;flex-direction:column;min-height:100svh}
  .stage{padding:0 12px;flex:1;display:flex;align-items:center;width:100%}.stage svg{border-radius:14px}
  .pin{transform:scale(2.3);transform-box:fill-box;transform-origin:center}.halo{animation:none;opacity:0}
@@ -87,7 +87,7 @@ h1{font-size:clamp(26px,3.6vw,42px)}
 <header>
  <div>
   <h1>KI in der Pflege</h1>
-  <p class="fq"><b>Forschungsfrage:</b> Wie weit darf die KI in der Pflege menschliche Aufgaben ersetzen, um den Fachkräftemangel auszugleichen, ohne Würde, Autonomie und menschliche Zuwendung zu gefährden?</p>
+  <p class="fq"><b>Forschungsfrage</b>Wie weit darf die KI in der Pflege menschliche Aufgaben ersetzen, um den Fachkräftemangel auszugleichen, ohne Würde, Autonomie und menschliche Zuwendung zu gefährden?</p>
  </div>
  <div class="prog" aria-live="polite"><span id="pc">0 von 6</span><span class="bar"><i id="pbar"></i></span></div>
 </header>
