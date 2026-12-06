@@ -7,11 +7,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: sachlich und ruhig, wie eine Fortbildung einer Klinik
-   IDEA: ein flach gezeichnetes Pflegezimmer, jedes Möbel ist ein Thema
-   PICTURE: Raum in Frontansicht mit Whiteboard, Schreibtisch, Bett, Roboter, Regal und Bild
-   COLOUR and TYPE: Klinikweiß, helles Eichenholz, Petrol als Akzent; IBM Plex Sans
-   LAYOUT: Kopfzeile mit Forscherfrage, Raum, feste Themenleiste unten, Infotafel rechts bzw. von unten */
 :root{color-scheme:light dark;
 --bg:light-dark(#e9edec,#0f1617);--card:light-dark(#ffffff,#162022);--ink:light-dark(#1b2629,#e6eeee);--soft:light-dark(#566468,#9fb0b2);
 --line:light-dark(#dde3e3,#263336);--acc:light-dark(#1d6b70,#4fb3b5);--acc-bg:light-dark(#e8f2f2,#1b3133)}
@@ -60,11 +55,7 @@ h1{font-size:clamp(26px,3.6vw,42px)}
 .pb a{color:var(--acc)}
 .law{margin:0 0 14px}.law dt{font-weight:600;color:var(--acc);font-size:15px;margin-top:10px}.law dd{margin:2px 0 0}
 .pb ul.q{font-size:14px;color:var(--soft)}
-.two{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:6px 0 10px}.two>div{border:1px solid var(--line);border-radius:12px;padding:4px 14px 4px}.two h3{margin-top:10px}
 .pb small{font-size:13.5px;color:var(--soft)}
-.free{min-height:46vh;border:2px dashed var(--line);border-radius:14px;display:grid;place-items:center;text-align:center;padding:24px;color:var(--soft)}
-.free b{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
-.free small{font-size:13.5px}
 .nav{display:flex;gap:10px;justify-content:space-between;margin-top:22px}
 .btn{flex:1;min-height:46px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px "IBM Plex Sans",sans-serif;cursor:pointer}
 .btn.f{background:var(--acc);border-color:var(--acc);color:#fff}
@@ -79,8 +70,7 @@ h1{font-size:clamp(26px,3.6vw,42px)}
  .chip{flex-direction:column;justify-content:center;gap:4px;padding:6px 2px;min-height:64px;font-size:11.5px;text-align:center;hyphens:auto;overflow-wrap:anywhere}
  .panel{top:auto;left:0;right:0;bottom:0;width:100%;height:80%;border-radius:20px 20px 0 0;border-bottom:0;transform:translateY(105%);padding-bottom:calc(92px + env(safe-area-inset-bottom))}
  .grab{display:block;width:40px;height:5px;border-radius:5px;background:var(--line);margin:8px auto 0}
- .two{grid-template-columns:minmax(0,1fr)}
- .ph{padding:10px 16px 12px}.ph h2{font-size:21px}.pb{padding:16px 16px 26px}.free{min-height:34vh}}
+ .ph{padding:10px 16px 12px}.ph h2{font-size:21px}.pb{padding:16px 16px 26px}}
 @media(prefers-reduced-motion:reduce){.halo{animation:none}.panel,.scrim,.bar i{transition:none}}
 </style>
 </head>
@@ -108,14 +98,12 @@ h1{font-size:clamp(26px,3.6vw,42px)}
  <g stroke="#00000014" stroke-width="2"><path d="M0 530H1200M0 580H1200M0 635H1200"/><path d="M150 490 110 680M360 490 340 680M600 490V680M840 490 860 680M1050 490 1090 680"/></g>
  <rect y="484" width="1200" height="10" fill="#bcc5c4"/>
 
- <!-- 6 Fazit: Fenster -->
  <g class="hs" data-i="5" tabindex="0" role="button" aria-label="Thema 6: Antwort auf die Forschungsfrage">
   <g class="obj"><rect x="520" y="70" width="250" height="190" rx="6" fill="#fff" filter="url(#sh)"/><rect x="532" y="82" width="226" height="166" rx="3" fill="url(#sky)"/>
   <g fill="#9fb2b8"><rect x="560" y="150" width="34" height="56"/><rect x="606" y="140" width="28" height="66"/><rect x="690" y="156" width="40" height="50"/></g>
   <path d="M645 82v166M532 165h226" stroke="#fff" stroke-width="7"/><rect x="510" y="258" width="270" height="12" rx="3" fill="#fff"/></g>
   <g class="pin"><circle class="halo" cx="770" cy="76" r="18"/><circle cx="770" cy="76" r="18"/><text x="770" y="76">6</text></g></g>
 
- <!-- 1 Ausgangslage: Whiteboard -->
  <g class="hs" data-i="0" tabindex="0" role="button" aria-label="Thema 1: Ausgangslage">
   <g class="obj" filter="url(#sh)"><rect x="60" y="90" width="300" height="190" rx="6" fill="#b9c2c3"/><rect x="70" y="100" width="280" height="170" rx="3" fill="#fbfcfc"/>
    <rect x="86" y="116" width="120" height="12" rx="3" fill="#1b2629"/>
@@ -126,13 +114,11 @@ h1{font-size:clamp(26px,3.6vw,42px)}
    <rect x="120" y="270" width="180" height="8" rx="3" fill="#9aa5a8"/></g>
   <g class="pin"><circle class="halo" cx="352" cy="96" r="18"/><circle cx="352" cy="96" r="18"/><text x="352" y="96">1</text></g></g>
 
- <!-- 5 Philosophisch: Bild -->
  <g class="hs" data-i="4" tabindex="0" role="button" aria-label="Thema 5: Philosophisch gesehen">
   <g class="obj" filter="url(#sh)"><rect x="830" y="100" width="170" height="124" rx="4" fill="#2f3a3e"/><rect x="840" y="110" width="150" height="104" fill="#f7f4ee"/>
    <circle cx="948" cy="140" r="12" fill="#e8c98f"/><path d="M840 214v-40q30-26 58-6t52-16q22-12 40 2v60Z" fill="#9fb8b0"/><path d="M840 214v-22q34-18 66-2t84-8v32Z" fill="#6f8f92"/></g>
   <g class="pin"><circle class="halo" cx="1000" cy="104" r="18"/><circle cx="1000" cy="104" r="18"/><text x="1000" y="104">5</text></g></g>
 
- <!-- 4 Recht: Bücherregal -->
  <g class="hs" data-i="3" tabindex="0" role="button" aria-label="Thema 4: Rechtliche Rahmenbedingungen">
   <g class="obj" filter="url(#sh)"><rect x="960" y="290" width="200" height="260" rx="4" fill="#8a6a4c"/><rect x="972" y="302" width="176" height="236" fill="#6e5239"/>
    <g fill="#8a6a4c"><rect x="972" y="358" width="176" height="7"/><rect x="972" y="420" width="176" height="7"/><rect x="972" y="482" width="176" height="7"/></g>
@@ -141,7 +127,6 @@ h1{font-size:clamp(26px,3.6vw,42px)}
    <path d="M1090 500h30v16q0 14-15 22q-15-8-15-22Z" fill="#c9b48f"/></g>
   <g class="pin"><circle class="halo" cx="1060" cy="282" r="18"/><circle cx="1060" cy="282" r="18"/><text x="1060" y="282">4</text></g></g>
 
- <!-- 2 KI heute: Schreibtisch + Bett mit Sensor -->
  <g class="hs" data-i="1" tabindex="0" role="button" aria-label="Thema 2: Was KI schon übernehmen kann">
   <g class="obj">
    <g filter="url(#sh)"><rect x="60" y="420" width="290" height="16" rx="4" fill="#e6e1d8"/><rect x="74" y="436" width="10" height="150" fill="#59636a"/><rect x="326" y="436" width="10" height="150" fill="#59636a"/>
@@ -153,7 +138,6 @@ h1{font-size:clamp(26px,3.6vw,42px)}
   </g>
   <g class="pin"><circle class="halo" cx="200" cy="314" r="18"/><circle cx="200" cy="314" r="18"/><text x="200" y="314">2</text></g></g>
 
- <!-- Bett mit Sensor (gehört zu 2) -->
  <g class="hs" data-i="1" tabindex="-1" aria-hidden="true">
   <g class="obj" filter="url(#sh)"><rect x="500" y="360" width="20" height="200" rx="5" fill="#c6cfd1"/><rect x="820" y="410" width="16" height="150" rx="5" fill="#c6cfd1"/>
    <rect x="506" y="440" width="320" height="56" rx="12" fill="#d7e4e3"/><rect x="506" y="418" width="320" height="34" rx="14" fill="#fff"/>
@@ -161,7 +145,6 @@ h1{font-size:clamp(26px,3.6vw,42px)}
    <rect x="506" y="492" width="320" height="8" rx="4" fill="#2aa6a0"/><circle cx="540" cy="566" r="9" fill="#2b3236"/><circle cx="800" cy="566" r="9" fill="#2b3236"/>
    <path d="M620 390v-20" stroke="#9aa5a8" stroke-width="3"/></g></g>
 
- <!-- 3 Zukunft: Roboter + Monitor -->
  <g class="hs" data-i="2" tabindex="0" role="button" aria-label="Thema 3: Was KI in Zukunft übernehmen kann und was nicht">
   <g class="obj" filter="url(#sh)">
    <rect x="866" y="250" width="6" height="300" fill="#9aa5a8"/><rect x="836" y="236" width="70" height="50" rx="5" fill="#2b3236"/><rect x="842" y="242" width="58" height="38" rx="3" fill="#071a1c"/>
@@ -171,7 +154,6 @@ h1{font-size:clamp(26px,3.6vw,42px)}
    <rect x="722" y="468" width="76" height="44" rx="6" fill="#2e3a3f"/><rect x="727" y="473" width="66" height="34" rx="3" fill="#0e2326"/><rect x="733" y="481" width="40" height="5" rx="2" fill="#4fb3b5"/><rect x="733" y="492" width="28" height="5" rx="2" fill="#9fb0b2"/></g>
   <g class="pin"><circle class="halo" cx="808" cy="460" r="18"/><circle cx="808" cy="460" r="18"/><text x="808" y="460">3</text></g></g>
 
- <!-- Pflanze -->
  <g filter="url(#sh)"><path d="M440 640h44l-6 38h-32Z" fill="#e4ded4"/><g fill="#6f8f6a"><ellipse cx="450" cy="610" rx="16" ry="34" transform="rotate(-20 450 610)"/><ellipse cx="474" cy="606" rx="15" ry="36" transform="rotate(18 474 606)"/><ellipse cx="462" cy="598" rx="12" ry="40"/></g></g>
 </svg>
 </main>
@@ -189,13 +171,6 @@ h1{font-size:clamp(26px,3.6vw,42px)}
 
 <script>
 {
-/* =====================================================================
-   HIER EUREN TEXT EINTRAGEN
-   Bei "text" zwischen die beiden Backticks ` ` schreiben.
-   Einfache HTML-Tags gehen: <p>Absatz</p>, <h3>Zwischenüberschrift</h3>,
-   <ul><li>Punkt</li></ul>, <a href="https://...">Quelle</a>
-   Solange "text" leer ist, wird die freie Fläche angezeigt.
-   ===================================================================== */
 const THEMEN=[
  {kurz:"Ausgangslage", titel:"Ausgangslage",
   text:`<h3>Fachkräftemangel</h3>
@@ -271,15 +246,13 @@ const THEMEN=[
 <h3>Fazit</h3>
 <p>KI darf in der Pflege so weit gehen, wie sie Pflegekräfte entlastet, und die Zeit, die dadurch frei wird, sollte in die Zuwendung zu den Menschen fließen. Den Fachkräftemangel kann KI abmildern. Allein ausgleichen kann sie ihn nicht, weil die Arbeit am und mit dem Menschen bei den Pflegekräften bleibt.</p>`}
 ];
-/* ===================================================================== */
-
 const $=id=>document.getElementById(id);const seen=new Set();let cur=-1,last=null;const N=THEMEN.length;
 function dock(){$("dock").innerHTML=THEMEN.map((t,i)=>`<button class="chip${seen.has(i)?" done":""}${i===cur?" on":""}" data-i="${i}" aria-label="Thema ${i+1}: ${t.titel}"><span class="n">${i+1}</span><span>${t.kurz}</span></button>`).join("");}
 function prog(){$("pc").textContent=seen.size+" von "+N;$("pbar").style.width=seen.size/N*100+"%";
  document.querySelectorAll(".hs").forEach(h=>h.classList.toggle("done",seen.has(+h.dataset.i)));dock();}
 function show(i){if(!document.body.classList.contains("open"))last=document.activeElement;cur=i;seen.add(i);prog();const t=THEMEN[i];
  $("pk").textContent="Thema "+(i+1)+" von "+N;$("pt").textContent=t.titel;
- $("ptext").innerHTML=t.text.trim()?t.text:`<div class="free"><div><b>Platz für euren Text</b><small>Inhalt folgt</small></div></div>`;
+ $("ptext").innerHTML=t.text;
  $("prev").hidden=i===0;$("next").textContent=i<N-1?"Nächstes Thema":"Zurück zum Raum";
  document.body.classList.add("open");$("panel").scrollTop=0;$("x").focus();}
 function hide(){document.body.classList.remove("open");cur=-1;dock();if(last&&last.focus)last.focus();}
